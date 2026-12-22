@@ -19,6 +19,8 @@
 
 <h1>Kids Mode</h1>
 
+<p><strong>Website:</strong> <a href="https://maxhayim.github.io/kids-mode/">maxhayim.github.io/kids-mode</a></p>
+
 <p>Kids Mode turns an Android TV into a kids' screen locked with a PIN: big tiles for the apps you choose (YouTube Kids, Scholastic, PBS KIDS and similar start there), and nothing else. Home, the remote's Settings key and any app the kids' apps link to all lead back to it, until a grown-up gives the PIN. While it's off, Home is your normal launcher, exactly as before.</p>
 
 <h2>Screenshots</h2>

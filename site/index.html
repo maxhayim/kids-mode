@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kids Mode: a PIN-locked kids' screen for Android TV</title>
+<meta name="description" content="A PIN-locked kids&#x27; screen for Android TV: the apps you choose, and nothing else. Free, open source, no internet permission.">
+<meta property="og:title" content="Kids Mode">
+<meta property="og:description" content="A PIN-locked kids&#x27; screen for Android TV: the apps you choose, and nothing else. Free, open source, no internet permission.">
+<meta property="og:url" content="https://maxhayim.github.io/kids-mode/">
+<meta property="og:image" content="https://maxhayim.github.io/kids-mode/img/kids-screen.jpg">
+<link rel="canonical" href="https://maxhayim.github.io/kids-mode/">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<nav><img src="img/logo.png" width="36" height="36" alt="">Kids Mode<a href="https://github.com/maxhayim/kids-mode">GitHub</a></nav>
+<div class="hero">
+<h1>Their apps, and nothing else</h1>
+<p class="lead">Kids Mode turns an Android TV into a kids' screen locked with a PIN. Home, the Settings key and links to other apps all lead back to it, until a grown-up gives the PIN.</p>
+<div class="go">
+  <a class="btn" href="https://github.com/maxhayim/kids-mode/releases/latest">Download the APK</a>
+  <a class="btn alt" href="https://github.com/maxhayim/kids-mode#installation-and-setup">Setup guide</a>
+</div>
+<figure><img class="frame" src="img/kids-screen.jpg" width="1280" height="720" alt="The kids&#x27; screen with a Scholastic tile and a Grown-ups tile"><figcaption>The kids' screen. Every app you allow is a big tile. App banners belong to their owners.</figcaption></figure>
+</div>
+</div></header>
+<main>
+<section><div class="wrap">
+<h2>For grown-ups</h2>
+<dl>
+  <dt>Choose the apps</dt><dd>Every TV app is listed; OK adds it or takes it off. YouTube Kids and apps from children's publishers start on the screen. The full YouTube does not.</dd>
+  <dt>A guard at the door</dt><dd>Any app that isn't allowed is sent straight back to the kids' screen, even when it's opened from a link.</dd>
+  <dt>A PIN that isn't stored</dt><dd>Only a salted hash is kept. After five wrong tries, each new try has to wait.</dd>
+  <dt>Your TV when it's off</dt><dd>Home goes straight to your normal launcher, exactly as before.</dd>
+</dl>
+</div></section>
+<section><div class="wrap">
+<h2>Small and private</h2>
+<p>No internet permission, no accounts, no analytics. The guard learns which app is in front and nothing else: never what's on screen, never the keys pressed.</p>
+</div></section>
+<section><div class="wrap">
+<h2>Install</h2>
+<ol>
+  <li>Download the APK from the <a href="https://github.com/maxhayim/kids-mode/releases/latest">latest release</a>, and the project's <code>install.sh</code>.</li>
+  <li>Switch on network debugging on the TV.</li>
+  <li>From a computer with ADB, run:<pre>TV_HOST=&lt;tv ip&gt; APK=KidsMode-x.y.z.apk ./install.sh</pre></li>
+  <li>On the TV, choose a PIN, check the kids' apps, then press Start Kids Mode.</li>
+</ol><p>Needs Android TV or Google TV on Android 8 or newer. Uninstalling puts your launcher back. Read the <a href="https://github.com/maxhayim/kids-mode#known-limitations">known limitations</a> first.</p>
+</div></section>
+</main>
+<footer><div class="wrap">MIT License. <a href="https://github.com/maxhayim/kids-mode">Source on GitHub</a> · <a href="https://github.com/maxhayim/kids-mode/issues">Report a problem</a></div></footer>
+
+</body>
+</html>
